@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sayso — Trade Voice Copilot</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav><strong>Sayso</strong><a href="docs/PRD.md">PRD</a><a href="docs/CEO_REVIEW.md">CEO Review</a><a href="research/notes.md">Research</a></nav>
+    <div class="hero-grid">
+      <section>
+        <p class="eyebrow">Voice copilot for HVAC & plumbing pros</p>
+        <h1>Close the job before the tech leaves the driveway.</h1>
+        <p class="lead">Sayso turns a greasy-hands voice note into work-order notes, parts requests, customer summaries, follow-ups, and job-tagged photos inside the shop's FSM.</p>
+        <div class="cta-row"><a class="button" href="#dashboard">View prototype</a><a class="button secondary" href="docs/OFFICE_HOURS.md">Read diagnostic</a></div>
+      </section>
+      <section class="phone" aria-label="Mobile technician mockup">
+        <div class="phone-top">Job #1842 · Martinez AC</div>
+        <div class="recording"><span></span> Listening...</div>
+        <p class="quote">"Replaced the compressor, need a new capacitor, customer wants a ductwork quote."</p>
+        <div class="chips"><b>Work note</b><b>Parts</b><b>Follow-up</b><b>Photo tag</b></div>
+        <button id="demoBtn">Structure voice note</button>
+      </section>
+    </div>
+  </header>
+
+  <main>
+    <section class="metrics">
+      <div><span>49.5K</span><p>keyword volume</p></div>
+      <div><span>+1607%</span><p>keyword growth</p></div>
+      <div><span>9/10</span><p>problem severity</p></div>
+      <div><span>5/10</span><p>execution difficulty</p></div>
+    </section>
+
+    <section class="workflow">
+      <h2>The workflow</h2>
+      <div class="steps">
+        <article><b>1</b><h3>Talk</h3><p>Technician narrates completion while still on site, using push-to-talk or hands-free cue.</p></article>
+        <article><b>2</b><h3>Structure</h3><p>AI extracts work performed, parts, quote opportunities, customer notes, and photo tags.</p></article>
+        <article><b>3</b><h3>Review</h3><p>Tech confirms low-confidence fields. Admin sees only clean jobs and exceptions.</p></article>
+        <article><b>4</b><h3>Sync</h3><p>Approved payload writes into ServiceTitan, Jobber, or export fallback with audit trail.</p></article>
+      </div>
+    </section>
+
+    <section id="dashboard" class="dashboard">
+      <div class="section-title"><p class="eyebrow">Sample dashboard</p><h2>Ops lead view: today's closeouts</h2></div>
+      <div class="dash-grid">
+        <aside class="card kpis">
+          <h3>Shop KPIs</h3>
+          <p><span>86%</span> complete before leaving site</p>
+          <p><span>31%</span> fewer dispatcher callbacks</p>
+          <p><span>$4,820</span> parts captured this week</p>
+          <p><span>18h</span> invoice delay avoided</p>
+        </aside>
+        <div class="card transcript">
+          <h3>Voice note → structured updates</h3>
+          <div class="bubble">"Swapped blower motor, filter is clogged, return next week for duct quote, photo shows serial plate."</div>
+          <ul id="updates">
+            <li><b>Work order:</b> Replaced blower motor; verified cooling cycle.</li>
+            <li><b>Parts:</b> 1x blower motor used; recommend filter replacement.</li>
+            <li><b>Follow-up:</b> Create ductwork quote task for next week.</li>
+            <li><b>Photo:</b> Tag serial plate to Job #1847.</li>
+          </ul>
+        </div>
+        <div class="card jobs">
+          <h3>Live review queue</h3>
+          <table><thead><tr><th>Job</th><th>Tech</th><th>Status</th><th>Confidence</th></tr></thead><tbody>
+            <tr><td>#1842 Martinez AC</td><td>Rosa</td><td>Ready to sync</td><td>94%</td></tr>
+            <tr><td>#1847 Patel Furnace</td><td>Mike</td><td>Needs part confirm</td><td>78%</td></tr>
+            <tr><td>#1851 Lee Plumbing</td><td>Andre</td><td>Synced to FSM</td><td>91%</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing">
+      <h2>Offer ladder</h2>
+      <div class="plans">
+        <article><p>Lead magnet</p><h3>Demo Webinar</h3><strong>Free</strong><span>Live closeout demo with real trade workflows.</span></article>
+        <article class="featured"><p>Frontend</p><h3>Starter</h3><strong>$30/tech/mo</strong><span>Voice closeout, review queue, one FSM/export.</span></article>
+        <article><p>Core</p><h3>Pro</h3><strong>$100-300/tech/mo</strong><span>Guidance, analytics, multilingual, inventory automation.</span></article>
+      </div>
+    </section>
+
+    <section class="notes">
+      <h2>Build thesis</h2>
+      <p>The wedge is not transcription. The wedge is cash-flow: fewer missing notes, faster invoices, captured parts, and follow-up quotes. If pilots cannot show that, kill or pivot.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
